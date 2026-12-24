@@ -16,8 +16,6 @@ import {
   ComparisonModes,
 } from '#vrt-components/comparison-modes'
 
-export { hasDiffMarkers } from '#vrt-components/comparison-model'
-
 type ComparisonProps = {
   variant: ComparisonVariant
   storyLabel: string
