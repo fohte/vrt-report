@@ -7,8 +7,14 @@
     "reg-publish-s3-plugin",
     "reg-simple-keygen-plugin"
   ],
+  "entry": ["src/report-entry.tsx!"],
+  "project": [
+    "**!",
+    "!src/components/report-fixtures.tsx!",
+    "!test/fixtures/**!"
+  ],
   "vite": {
-    "entry": ["src/report-entry.tsx", "src/report-template.html"]
+    "entry": ["src/report-template.html"]
   },
   "ignore": ["commitlint-plugin-no-external-refs.cjs"]
 }

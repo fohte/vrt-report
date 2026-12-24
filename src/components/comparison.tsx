@@ -16,11 +16,7 @@ import {
   ComparisonModes,
 } from '#vrt-components/comparison-modes'
 
-export type { ComparisonVariant } from '#vrt-components/comparison-model'
-export {
-  getComparisonPanes,
-  hasDiffMarkers,
-} from '#vrt-components/comparison-model'
+export { hasDiffMarkers } from '#vrt-components/comparison-model'
 
 type ComparisonProps = {
   variant: ComparisonVariant
