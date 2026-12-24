@@ -1,6 +1,7 @@
 import type { Meta, StoryObj } from '@storybook/react-vite'
 
-import { Comparison, type ComparisonVariant } from '#vrt-components/comparison'
+import { Comparison } from '#vrt-components/comparison'
+import type { ComparisonVariant } from '#vrt-components/comparison-model'
 
 const previewImage = (background: string, accent: string, shifted: boolean) => {
   const offset = shifted ? 46 : 0

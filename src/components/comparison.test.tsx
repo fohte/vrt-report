@@ -4,7 +4,7 @@ import {
   type ComparisonVariant,
   getComparisonPanes,
   hasDiffMarkers,
-} from '#vrt-components/comparison'
+} from '#vrt-components/comparison-model'
 
 const changed: ComparisonVariant = {
   name: 'sample',

@@ -3,7 +3,8 @@ import { SegmentedControl } from '@fohte/ui/segmented-control'
 import { useEffect, useRef } from 'react'
 
 import type { ReportStoryView, ReportVariantView } from '#report-logic'
-import { Comparison, hasDiffMarkers } from '#vrt-components/comparison'
+import { Comparison } from '#vrt-components/comparison'
+import { hasDiffMarkers } from '#vrt-components/comparison-model'
 
 export type DetailComparisonMode = 'diff' | 'slide' | '2up' | 'blend' | 'toggle'
 

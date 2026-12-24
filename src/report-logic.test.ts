@@ -12,7 +12,6 @@ import {
   getStoryVariantGroups,
   getVisibleDetailEntries,
   getVisibleStories,
-  matchesSearch,
   normalizeSearchQuery,
   type ReportFilter,
   type ReportStory,
@@ -145,7 +144,11 @@ describe('report story logic', () => {
         'source-path-needle',
         'variant-name-needle',
         'missing-needle',
-      ].map((query) => matchesSearch(story, query)),
+      ].map(
+        (query) =>
+          getVisibleStories([story], { query, filter: 'all', selection: null })
+            .length === 1,
+      ),
     ).toEqual([true, true, true, true, true, false])
   })
 

@@ -90,10 +90,7 @@ export const getComponentStatuses = (
     stories.some((story) => storyStatuses(story).includes(status)),
   )
 
-export const matchesSearch = (
-  story: SearchableStory,
-  query: string,
-): boolean => {
+const matchesSearch = (story: SearchableStory, query: string): boolean => {
   if (!query) return true
   const text = [
     story.storyId,
